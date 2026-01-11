@@ -1,12 +1,9 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
-COMS W4701 Artificial Intelligence - Programming Homework 2
-
-This module contains a simple graphical user interface for Othello. 
+Graphical use interface for th Othello game.
 
 @author: Daniel Bauer 
 """
+
 from tkinter import *
 from tkinter import scrolledtext
 
@@ -136,7 +133,7 @@ def main():
     else: 
         p1 = Player(1)
         p2 = Player(2)
-    game = OthelloGameManager(dimension=4)
+    game = OthelloGameManager(dimension=8)
     gui = OthelloGui(game, p1, p2) 
     gui.run()
 

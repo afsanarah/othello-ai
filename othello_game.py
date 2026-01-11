@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-COMS W4701 Artificial Intelligence - Programming Homework 2
-
 This module contains the main Othello game which maintains the board, score, and 
 players.  
 
@@ -31,7 +29,7 @@ class Player(object):
 
 class AiPlayerInterface(Player):
 
-    TIMEOUT = 20 
+    TIMEOUT = 10 
 
     def __init__(self, filename, color):
         self.color = color
@@ -151,13 +149,3 @@ def play_game(game, player1, player2):
   
     
 
-if __name__ == "__main__":
-
-
-    if not len(sys.argv) == 3: 
-        print("Usage: python othello_game [p1_ai1.py] [p2_ai2.py]")
-    else:
-        player1 = AiPlayerInterface(sys.argv[1],1)
-        player2 = AiPlayerInterface(sys.argv[2],2)
-        game = OthelloGameManager(dimension=8)
-        play_game(game, player1, player2)

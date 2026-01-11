@@ -1,6 +1,4 @@
 """
-COMS W4701 Artificial Intelligence - Programming Homework 2
-
 This module contains functions that are accessed by the game manager
 and by the each AI player. Feel free to call these functions when 
 building your AIs. 
@@ -9,10 +7,6 @@ building your AIs.
 """
 
 def find_lines(board, i, j, player):
-    """
-    Find all the uninterupted lines of stones that would be captured if player
-    plays column i and row j. 
-    """
     lines = []
     for xdir, ydir in [[0, 1], [1, 1], [1, 0], [1, -1], [0, -1], [-1, -1], 
                        [-1, 0], [-1, 1]]:
@@ -39,10 +33,6 @@ def find_lines(board, i, j, player):
    
 
 def get_possible_moves(board, player):
-    """
-    Return a list of all possible (column,row) tuples that player can play on
-    the current board. 
-    """
     result = []
     for i in range(len(board)):
         for j in range(len(board)):
